@@ -1,0 +1,18 @@
+
+{
+  "slack": {
+    "bot_token": "test-token-for-development",
+    "default_channel": "#security-alerts",
+    "max_findings_per_message": 5,
+    "include_summary": true
+  },
+  "semgrep": {
+    "mcp_endpoint": "http://localhost:3000",
+    "default_config": "auto",
+    "max_findings": 100,
+    "default_severities": ["CRITICAL", "HIGH", "MEDIUM"]
+  },
+  "log_level": "INFO",
+  "enable_platform_integration": true,
+  "enable_local_scanning": true
+}
